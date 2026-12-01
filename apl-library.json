@@ -1,0 +1,20 @@
+{
+  "name": "reportlab",
+  "package": "reportlab",
+  "version": "1.0.0",
+  "title": "مكتبة reportlab — تقارير PDF للغة APL",
+  "description": "تقارير PDF. كلمات عربية للغة APL تلف حزمة reportlab.",
+  "entry": "reportlab_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "reportlab"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "reportlab"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-reportlab"
+}
