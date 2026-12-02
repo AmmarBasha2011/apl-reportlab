@@ -2555,8 +2555,6 @@ REPORTLAB_FUNCS = {
     "ريبورت_لاب_ليب_يامل_بارسير_باج_بريك": "reportlab.lib.yaml.Parser.pageBreak",
     "ريبورت_لاب_ليب_يامل_بارسير_ف_سباك": "reportlab.lib.yaml.Parser.vSpace",
     "ريبورت_لاب_ليب_يامل_بارسير_كوستوم": "reportlab.lib.yaml.Parser.custom",
-    "ريبورت_لاب_ليب_يكستفورمات_ديكتفورمات": "reportlab.lib.extformat.dictformat",
-    "ريبورت_لاب_ليب_يكستفورمات_ماجيكفورمات": "reportlab.lib.extformat.magicformat",
 }
 
 REPORTLAB_CONSTS = {
