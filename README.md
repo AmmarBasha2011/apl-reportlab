@@ -24,7 +24,7 @@ pip install reportlab
 
 ## الكلمات اللي بتضيفها
 
-**2707 عنصراً عربياً** (الدوال: 2548، الثوابت: 159).
+**2705 عنصراً عربياً** (الدوال: 2546، الثوابت: 159).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -2574,8 +2574,6 @@ pip install reportlab
 | `ريبورت_لاب_ليب_يامل_بارسير_باج_بريك` | `reportlab.lib.yaml.Parser.pageBreak` | دالة |
 | `ريبورت_لاب_ليب_يامل_بارسير_ف_سباك` | `reportlab.lib.yaml.Parser.vSpace` | دالة |
 | `ريبورت_لاب_ليب_يامل_بارسير_كوستوم` | `reportlab.lib.yaml.Parser.custom` | دالة |
-| `ريبورت_لاب_ليب_يكستفورمات_ديكتفورمات` | `reportlab.lib.extformat.dictformat` | دالة |
-| `ريبورت_لاب_ليب_يكستفورمات_ماجيكفورمات` | `reportlab.lib.extformat.magicformat` | دالة |
 | `ريبورت_لاب_بدفباس_بدفدوك_PDF_باج_لابيل_ROMAN_LOWER` | `reportlab.pdfbase.pdfdoc.PDFPageLabel.ROMAN_LOWER` | ثابت |
 | `ريبورت_لاب_بدفباس_بدفدوك_PDF_باج_لابيل_ROMAN_UPPER` | `reportlab.pdfbase.pdfdoc.PDFPageLabel.ROMAN_UPPER` | ثابت |
 | `ريبورت_لاب_بدفباس_بدفدوك_PDF_باج_لابيل_ارابيك` | `reportlab.pdfbase.pdfdoc.PDFPageLabel.ARABIC` | ثابت |
